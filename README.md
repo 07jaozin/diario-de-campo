@@ -62,6 +62,6 @@ src/telas/DetalheScreen.tsx
 
 Quando o usuário nega uma permissão (câmera, galeria ou localização), o app não trava: mostra um aviso explicando que precisa da permissão e um botão "Abrir configurações". Se a localização for negada ou o GPS falhar, o registro é salvo mesmo assim, com latitude, longitude e precisão vazias. Se o aparelho não tiver magnetômetro, aparece uma mensagem e o rumo fica vazio.
 
-Sobre a bússola: o magnetômetro mostra o norte magnético, que em Araraquara fica cerca de 21° diferente do norte geográfico. Ela também oscila perto de objetos de metal e quando o celular não está na horizontal. _(Completar com o que o grupo observou nos testes.)_
+Sobre a bússola: o magnetômetro mostra o norte magnético, que em Araraquara fica cerca de 21° diferente do norte geográfico. Ela também oscila perto de objetos de metal e quando o celular não está na horizontal. Nos testes, no início a seta girava ao contrário; corrigimos invertendo o sinal no cálculo do rumo e, depois disso, a bússola passou a acompanhar corretamente a direção. Também testamos negar as permissões e o app respondeu bem, mostrando o aviso e o botão para abrir as configurações, sem travar.
 
 Copiamos a foto para a pasta do app porque o endereço que a câmera devolve fica numa pasta de cache, que o sistema pode limpar. No caso da galeria, a cópia evita perder a imagem se ela for apagada de lá.
